@@ -35,5 +35,5 @@ group :development, :test do
   gem "faker", "~> 3.8"
   gem "brakeman", "~> 8.1", require: false
   gem "bundler-audit", "~> 0.9", require: false
-  gem "debug", "~> 1.11", platforms: %i[mri windows], require: "debug/prelude"
+  gem "debug", "~> 1.13", platforms: %i[mri windows], require: "debug/prelude"
 end
