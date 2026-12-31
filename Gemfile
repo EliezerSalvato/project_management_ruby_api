@@ -25,7 +25,7 @@ group :development do
 end
 
 group :test do
-  gem "simplecov", "~> 1.3", require: false
+  gem "simplecov", "~> 1.4", require: false
   gem "rspec-rails", "~> 8.0"
 end
 
