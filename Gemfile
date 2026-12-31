@@ -6,7 +6,7 @@ ruby "3.4.12"
 gem "rails", "~> 8.1.4"
 gem "pg", "~> 1.7"
 gem "puma", "~> 8.0"
-gem "bootsnap", "~> 1.26", require: false
+gem "bootsnap", "~> 1.27", require: false
 
 # API
 gem "jsonapi-serializer", "~> 2.2"
